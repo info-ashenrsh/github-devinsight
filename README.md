@@ -17,6 +17,12 @@
 
 ---
 
+<div align="center">
+
+### 🚀 <a href="https://github-devinsight.netlify.app/"><strong>View Live Demo – github-devinsight.netlify.app</strong></a>
+
+</div>
+
 ## 🌟 About the Project
 
 **GitHub DevInsight** is a modern, interactive dashboard designed to make exploring GitHub profiles and repositories easier.
